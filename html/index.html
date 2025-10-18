@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee House - Hương vị đậm đà</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="home-page" id="homePage">
+        <header>
+  <nav class="navbar">
+    <div class="logo">The Coffee House</div>
+    <ul class="nav-links">
+      <li><a href="#">Trang chủ</a></li>
+      <li><a href="#">Sản phẩm</a></li>
+      <li><a href="#">Về chúng tôi</a></li>
+      <li><a href="#">Liên hệ</a></li>
+    </ul>
+    <a href="#" class="cta-button">Đặt hàng ngay</a>
+  </nav>
+</header>
+
+        <section class="hero" id="home">
+            <h1>Hương Vị Cafe Đậm Đà</h1>
+            <p>Khám phá thế giới cafe với những hạt cafe rang xay thượng hạng, mang đến trải nghiệm tuyệt vời cho mọi tách cafe</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">Xem thực đơn</a>
+                <a href="#about" class="btn-secondary">Tìm hiểu thêm</a>
+            </div>
+        </section>
+
+        <section class="container" id="menu">
+            <h2 class="section-title">Thực Đơn Đặc Biệt</h2>
+            <div class="products">
+    <div class="product-card">
+        <div class="product-image"><img class="img" src="https://product.hstatic.net/1000075078/product/1737355571_chocolate-nong_c7331fe6900b403c83633a435f3527ac_large.png" alt="product"></div>
+        <div class="product-info">
+            <h3>chocolate Nóng</h3>
+            <p>Chocolate nóng thơm ngon, béo ngậy từ sô cô la nguyên chất</p>
+            <div class="price">70.000đ</div>
+            <button class="add-to-cart" onclick="addToCart('Chocolate Nóng', 70000, 'Chocolate nóng thơm ngon, béo ngậy từ sô cô la nguyên chất', 'https://product.hstatic.net/1000075078/product/1737355571_chocolate-nong_c7331fe6900b403c83633a435f3527ac_large.png')">Thêm vào giỏ</button>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product-image"><img class="img" src="https://product.hstatic.net/1000075078/product/1737355560_chocolate-da_93e902464187494a8d309db309796206_large.png" alt="product"></div>
+        <div class="product-info">
+            <h3>Chocolate Đá</h3>
+            <p>Chocolate đá mát lạnh, ngọt ngào từ sô cô la nguyên chất</p>
+            <div class="price">75.000đ</div>
+            <button class="add-to-cart" onclick="addToCart('Chocolate Đá', 75000, 'Chocolate đá mát lạnh, ngọt ngào từ sô cô la nguyên chất', 'https://product.hstatic.net/1000075078/product/1737355560_chocolate-da_93e902464187494a8d309db309796206_large.png')">Thêm vào giỏ</button>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product-image"><img class="img" src="https://cdn.hstatic.net/products/1000075078/matcha_latte_tay_bac_da_d5ba2ffade1e4917ab810e626805bc18_large.png" alt="product"></div>
+        <div class="product-info">
+            <h3>Matcha Latte</h3>
+            <p>Matcha latte mềm mại với lớp sữa tươi nhẹ nhàng</p>
+            <div class="price">70.000đ</div>
+            <button class="add-to-cart" onclick="addToCart('Matcha Latte', 70000, 'Matcha latte mềm mại với lớp sữa tươi nhẹ nhàng', 'https://cdn.hstatic.net/products/1000075078/matcha_latte_tay_bac_da_d5ba2ffade1e4917ab810e626805bc18_large.png')">Thêm vào giỏ</button>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product-image"><img class="img" src="https://cdn.hstatic.net/products/1000075078/caramel_macchiato_da_5549b94596d94133973b97ea2d04d735_large.png" alt="product"></div>
+        <div class="product-info">
+            <h3>Caramel Macchiato Đá</h3>
+            <p>Sự kết hợp giữa espresso, caramel và sữa tươi mát lạnh</p>
+            <div class="price">35.000đ</div>
+            <button class="add-to-cart" onclick="addToCart('Caramel Macchiato Đá', 35000, 'Sự kết hợp giữa espresso, caramel và sữa tươi mát lạnh', 'https://cdn.hstatic.net/products/1000075078/caramel_macchiato_da_5549b94596d94133973b97ea2d04d735_large.png')">Thêm vào giỏ</button>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product-image"><img class="img" src="https://cdn.hstatic.net/products/1000075078/bac_xiu_truyen_thong_2694ea6d85c047fa9a559c2a85f0e766_large.png" alt="product"></div>
+        <div class="product-info">
+            <h3>Bạc Xỉu</h3>
+            <p>Cafe sữa ngọt ngào theo phong cách Sài Gòn</p>
+            <div class="price">40.000đ</div>
+            <button class="add-to-cart" onclick="addToCart('Bạc Xỉu', 40000, 'Cafe sữa ngọt ngào theo phong cách Sài Gòn', 'https://cdn.hstatic.net/products/1000075078/bac_xiu_truyen_thong_2694ea6d85c047fa9a559c2a85f0e766_large.png')">Thêm vào giỏ</button>
+        </div>
+    </div>
+    <div class="product-card">
+        <div class="product-image"><img class="img" src="https://cdn.hstatic.net/products/1000075078/oolong_tu_quy_dau_tran_chau_e16a21319d284927af10d285948655e2_large.png" alt="product"></div>
+        <div class="product-info">
+            <h3>Oolong Tứ Quý Dâu</h3>
+            <p>Trà Oolong thượng hạng kết hợp cùng dâu tươi và trân châu dai ngon</p>
+            <div class="price">60.000đ</div>
+            <button class="add-to-cart" onclick="addToCart('Oolong Tứ Quý Dâu', 60000, 'Trà Oolong thượng hạng kết hợp cùng dâu tươi và trân châu dai ngon', 'https://cdn.hstatic.net/products/1000075078/oolong_tu_quy_dau_tran_chau_e16a21319d284927af10d285948655e2_large.png')">Thêm vào giỏ</button>
+        </div>
+    </div>
+</div>
+        </section>
+
+        <section class="features" id="about">
+            <h2 class="section-title">Tại Sao Chọn Chúng Tôi?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Nguyên Liệu Tươi Ngon</h3>
+                    <p>Cafe rang xay hàng ngày từ hạt cafe chất lượng cao</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Giao Hàng Nhanh</h3>
+                    <p>Đảm bảo giao hàng trong 30 phút tại khu vực nội thành</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Giá Cả Hợp Lý</h3>
+                    <p>Chất lượng cao với mức giá phải chăng cho mọi người</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Phục Vụ Tận Tâm</h3>
+                    <p>Đội ngũ nhân viên chuyên nghiệp, thân thiện</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer" id="contact">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h3>Giới thiệu</h3>
+                <ul>
+                    <li><a href="#">Về Chúng Tôi</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Khuyến mãi</a></li>
+                    <li><a href="#">Chuyện cà phê</a></li>
+                    <li><a href="#">Cửa Hàng</a></li>
+                    <li><a href="#">Tuyển dụng</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Điều khoản</h3>
+                <ul>
+                    <li><a href="#">Điều khoản sử dụng</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin</a></li>
+                    <li><a href="#">Hướng dẫn xuất hóa đơn GTGT</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <p>Đặt hàng: 0909055594</p>
+                    </div>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <p>Liên hệ</p>
+                        <p>KTX IUH, Tầng 12, phòng số 9</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <iframe 
+                    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FThe.Coffee.House.2014&tabs=timeline&width=340&height=130&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" 
+                    width="340" height="130" style="border:none;overflow:hidden" scrolling="no" frameborder="0" 
+                    allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+                </iframe>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            <p>Công ty cổ phần thương mại dịch vụ Trà Cà Phê VN</p>
+            <p>Mã số DN: 0312867172 do sở kế hoạch và đầu tư tp. HCM cấp ngày 23/07/2014. Người đại diện: Nguyễn Ngọc Toàn</p>
+            <p>Địa chỉ: Số 12 Nguyễn Văn Bảo, P. Hạnh Thông, Thành phố Hồ Chí Minh</p>
+            <p>© 2014-2022 Công ty cổ phần thương mại dịch vụ Trà Cà Phê VN mọi quyền bảo lưu</p>
+        </div>
+    </div>
+</footer>
+
+    <div class="checkout-page" id="checkoutPage">
+    <header>
+        <nav>
+            <div class="logo" onclick="goHome()">The Coffee House</div> <ul class="nav-links">
+                <li><a href="#" onclick="goHome()">Trang chủ</a></li>
+            </ul>
+        </nav>
+    </header>
+    </div>
+
+        <div class="checkout-container">
+            <div class="checkout-header">
+                <div class="back-button" onclick="goHome()">
+                    ← Quay lại mua sắm
+                </div>
+                <h1>Giỏ Hàng & Thanh Toán</h1>
+            </div>
+            <div id="cartContent"></div>
+        </div>
+    </div>
+
+    <div class="cart-icon" onclick="viewCart()">
+        🛒
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+    <script src = "../javascript/index.js"></script>
+</body>
+</html>
