@@ -403,18 +403,23 @@ nav {
 }
 
 /* Page Hiding Logic */
-.home-page.hidden, .checkout-page {
+.checkout-page {
     display: none;
-}
-.checkout-page.active {
-    display: block;
+    min-height: 100vh;
+    background-color: #f5f5f5;
 }
 
 /* Checkout Page */
+.checkout-page {
+    position: relative;
+    z-index: 1;
+}
+
 .checkout-container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem;
+    min-height: 100vh;
 }
 
 .checkout-header {

@@ -10,34 +10,64 @@ let cart = [];
             updateCartCount();
             
             const icon = document.querySelector('.cart-icon');
-            icon.style.transform = 'scale(1.3)';
-            setTimeout(() => {
-                icon.style.transform = 'scale(1)';
-            }, 300);
+            if (icon) {
+                icon.style.transform = 'scale(1.3)';
+                setTimeout(() => {
+                    icon.style.transform = 'scale(1)';
+                }, 300);
+            }
             
             showNotification(`Đã thêm ${name} vào giỏ hàng!`);
         }
 
         function updateCartCount() {
             const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
-            document.getElementById('cartCount').textContent = totalItems;
+            const cartCountElement = document.getElementById('cartCount');
+            if (cartCountElement) {
+                cartCountElement.textContent = totalItems;
+            }
         }
 
         function viewCart() {
-            document.getElementById('homePage').classList.add('hidden');
-            document.getElementById('checkoutPage').classList.add('active');
+            console.log('viewCart called');
+            
+            // Ẩn trang chủ
+            const homePage = document.getElementById('homePage');
+            if (homePage) {
+                homePage.style.display = 'none';
+                console.log('Home page hidden');
+            }
+            
+            // Hiển thị trang checkout
+            const checkoutPage = document.getElementById('checkoutPage');
+            if (checkoutPage) {
+                checkoutPage.style.display = 'block';
+                console.log('Checkout page shown');
+            } else {
+                console.error('Checkout page not found!');
+                return;
+            }
+            
+            // Render nội dung giỏ hàng
             renderCheckout();
             window.scrollTo(0, 0);
         }
 
         function goHome() {
-            document.getElementById('homePage').classList.remove('hidden');
-            document.getElementById('checkoutPage').classList.remove('active');
+            const homePage = document.getElementById('homePage');
+            const checkoutPage = document.getElementById('checkoutPage');
+            
+            if (homePage) homePage.style.display = 'block';
+            if (checkoutPage) checkoutPage.style.display = 'none';
+            
             window.scrollTo(0, 0);
         }
 
         function renderCheckout() {
+            console.log('renderCheckout called');
             const cartContent = document.getElementById('cartContent');
+            console.log('cartContent element:', cartContent);
+            console.log('cart length:', cart.length);
             
             if (cart.length === 0) {
                 cartContent.innerHTML = `
@@ -177,3 +207,13 @@ let cart = [];
                 notification.remove();
             }, 3000);
         }
+
+        // Khởi tạo khi trang load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartCount();
+            // Đảm bảo trang checkout bị ẩn khi load (chỉ ẩn nếu chưa được set)
+            const checkoutPage = document.getElementById('checkoutPage');
+            if (checkoutPage && checkoutPage.style.display === '') {
+                checkoutPage.style.display = 'none';
+            }
+        });
